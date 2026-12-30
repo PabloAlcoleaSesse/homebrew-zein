@@ -17,8 +17,11 @@ class Zein < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "fac8b6975caf6f5489c380293143021b3cb28289b2dc11a47cd7697ec3a3b7eb"
+
+    on_intel do
+      url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fac8b6975caf6f5489c380293143021b3cb28289b2dc11a47cd7697ec3a3b7eb"
+    end
   end
 
   def install
