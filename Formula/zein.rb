@@ -1,26 +1,28 @@
 class Zein < Formula
   desc "Fast, modeless terminal text editor"
   homepage "https://github.com/PabloAlcoleaSesse/zein"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "0840635374691a1a27dc4996f7d0cf7b4f620ecb25d4699272994698e3815564"
+      sha256 "e5d2250f209ef51e33c316c85ecd236f66540584da1f6b9702437d2587121994"
     end
     on_intel do
       url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "35a73ac53389bb2c27a07b4d2234915d73b180fa147b3ce3ea1b3b6fecfc6984"
+      sha256 "c87b71586742ab360f3bad82cd2d5f65a85e978c802f1c30f08562ee950132f4"
     end
   end
 
   on_linux do
-    depends_on arch: :x86_64
-
+    on_arm do
+      url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4ac96ffe468a46f8e71599eeb27e82104e70f32e142b159a41ea5ef5d662038d"
+    end
     on_intel do
       url "https://github.com/PabloAlcoleaSesse/zein/releases/download/v#{version}/zein-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fac8b6975caf6f5489c380293143021b3cb28289b2dc11a47cd7697ec3a3b7eb"
+      sha256 "24a695f2d63f3bb18a2fc64beffa4fab9932d06f5090fb6c9203baf6b0e7a6a1"
     end
   end
 
